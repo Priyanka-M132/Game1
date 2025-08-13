@@ -1,0 +1,222 @@
+[
+  {
+    "franchise": "Zootopia",
+    "question": "What is the rabbit police officer's name?",
+    "choices": [
+      "Judy Hopps",
+      "Nick Wilde",
+      "Bellwether",
+      "Clawhauser"
+    ],
+    "answer": "Judy Hopps"
+  },
+  {
+    "franchise": "Zootopia",
+    "question": "Who is Judy's fox partner and friend?",
+    "choices": [
+      "Nick Wilde",
+      "Finnick",
+      "Flash",
+      "Duke Weaselton"
+    ],
+    "answer": "Nick Wilde"
+  },
+  {
+    "franchise": "Zootopia",
+    "question": "Which character is the sheep who masterminds the conspiracy?",
+    "choices": [
+      "Assistant Mayor Bellwether",
+      "Mayor Lionheart",
+      "Gazelle",
+      "Clawhauser"
+    ],
+    "answer": "Assistant Mayor Bellwether"
+  },
+  {
+    "franchise": "Zootopia",
+    "question": "The sloth who works at the DMV is named\u2026",
+    "choices": [
+      "Flash",
+      "Dash",
+      "Bolt",
+      "Zoom"
+    ],
+    "answer": "Flash"
+  },
+  {
+    "franchise": "Ice Age",
+    "question": "What is the name of the woolly mammoth?",
+    "choices": [
+      "Manny",
+      "Sid",
+      "Diego",
+      "Buck"
+    ],
+    "answer": "Manny"
+  },
+  {
+    "franchise": "Ice Age",
+    "question": "Which species is Sid?",
+    "choices": [
+      "Sloth",
+      "Saber\u2011toothed tiger",
+      "Opossum",
+      "Dodo"
+    ],
+    "answer": "Sloth"
+  },
+  {
+    "franchise": "Ice Age",
+    "question": "Which character is obsessed with an acorn?",
+    "choices": [
+      "Scrat",
+      "Sid",
+      "Diego",
+      "Crash"
+    ],
+    "answer": "Scrat"
+  },
+  {
+    "franchise": "Ice Age",
+    "question": "Diego, a main character in Ice Age, is a\u2026",
+    "choices": [
+      "Saber\u2011toothed tiger",
+      "Woolly mammoth",
+      "Ground sloth",
+      "Glyptodon"
+    ],
+    "answer": "Saber\u2011toothed tiger"
+  },
+  {
+    "franchise": "Despicable Me",
+    "question": "Who is the supervillain turned adoptive dad?",
+    "choices": [
+      "Gru",
+      "Vector",
+      "El Macho",
+      "Balthazar Bratt"
+    ],
+    "answer": "Gru"
+  },
+  {
+    "franchise": "Despicable Me",
+    "question": "Gru's small yellow helpers are called\u2026",
+    "choices": [
+      "Minions",
+      "Toons",
+      "Bots",
+      "Sprites"
+    ],
+    "answer": "Minions"
+  },
+  {
+    "franchise": "Despicable Me",
+    "question": "Which trio of girls does Gru adopt?",
+    "choices": [
+      "Margo, Edith, and Agnes",
+      "Anna, Elsa, and Olaf",
+      "Lucy, Edith, and Agnes",
+      "Margo, Lucy, and Agnes"
+    ],
+    "answer": "Margo, Edith, and Agnes"
+  },
+  {
+    "franchise": "Despicable Me",
+    "question": "Vector is known for wearing which color tracksuit?",
+    "choices": [
+      "Orange",
+      "Blue",
+      "Green",
+      "Purple"
+    ],
+    "answer": "Orange"
+  },
+  {
+    "franchise": "The Incredibles",
+    "question": "What is the family's last name?",
+    "choices": [
+      "Parr",
+      "Parker",
+      "Allen",
+      "Incredible"
+    ],
+    "answer": "Parr"
+  },
+  {
+    "franchise": "The Incredibles",
+    "question": "Which hero says \u201cNo capes!\u201d as a design rule?",
+    "choices": [
+      "Edna Mode",
+      "Elastigirl",
+      "Mr. Incredible",
+      "Frozone"
+    ],
+    "answer": "Edna Mode"
+  },
+  {
+    "franchise": "The Incredibles",
+    "question": "Dash's primary superpower is\u2026",
+    "choices": [
+      "Super speed",
+      "Invisibility",
+      "Force fields",
+      "Flight"
+    ],
+    "answer": "Super speed"
+  },
+  {
+    "franchise": "The Incredibles",
+    "question": "What is the baby's name?",
+    "choices": [
+      "Jack\u2011Jack",
+      "Tony",
+      "Buddy",
+      "Winston"
+    ],
+    "answer": "Jack\u2011Jack"
+  },
+  {
+    "franchise": "Finding Nemo",
+    "question": "What kind of fish is Nemo?",
+    "choices": [
+      "Clownfish",
+      "Goldfish",
+      "Angelfish",
+      "Blue tang"
+    ],
+    "answer": "Clownfish"
+  },
+  {
+    "franchise": "Finding Nemo",
+    "question": "Nemo's father's name is\u2026",
+    "choices": [
+      "Marlin",
+      "Dory",
+      "Gill",
+      "Bruce"
+    ],
+    "answer": "Marlin"
+  },
+  {
+    "franchise": "Finding Nemo",
+    "question": "Dory is known for having\u2026",
+    "choices": [
+      "Short\u2011term memory loss",
+      "Super hearing",
+      "An allergy to bubbles",
+      "A fear of jellyfish"
+    ],
+    "answer": "Short\u2011term memory loss"
+  },
+  {
+    "franchise": "Finding Nemo",
+    "question": "Which character famously says, \u2018Fish are friends, not food\u2019?",
+    "choices": [
+      "Bruce",
+      "Gill",
+      "Crush",
+      "Nigel"
+    ],
+    "answer": "Bruce"
+  }
+]
